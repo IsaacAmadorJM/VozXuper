@@ -1,5 +1,13 @@
 {
   "schemaVersion": 1,
   "packageName": "com.isaac.tv.autostart",
-  "latest": null
+  "latest": {
+    "versionCode": 43824,
+    "versionName": "4.35.40-prueba8",
+    "minSdk": 19,
+    "url": "https://raw.githubusercontent.com/IsaacAmadorJM/VozXuper/main/releases/43824/TV-Inicio.apk",
+    "size": 78743771,
+    "sha256": "2105bae1cf110c06925a74b98dbe046af1ceea4fc02da2514309056d460f16df",
+    "notes": "Base de reproducción renovada. Conserva inicio en Favoritos, pantalla completa, voz por posición de favorito y CH como flechas. Incluye el canal propio de actualizaciones."
+  }
 }
